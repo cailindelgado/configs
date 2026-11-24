@@ -1,0 +1,32 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+    {
+        "context": "Workspace",
+        "bindings": {
+            // "shift shift": "file_finder::Toggle"
+        }
+    },
+    {
+        "context": "Editor && (vim_mode == normal || vim_mode == visual) && !VimWaiting && !menu",
+        "bindings": {
+            // "j k": "vim::NormalBefore"
+            "space f": "editor::Format",
+            "space e": "workspace::ToggleLeftDock",
+            "space t": "workspace::NewTerminal",
+            "space w": "pane::CloseActiveItem",
+            "space /": "workspace::NewSearch",
+            "g d": "editor::GoToDefinition",
+            "g r": "editor::FindAllReferences",
+            "g h": "editor::Hover", // show docs information
+            "space r": "editor::Rename",
+            "[ d": "editor::GoToPreviousDiagnostic",
+            "] d": "editor::GoToDiagnostic"
+        }
+    }
+]
